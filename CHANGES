@@ -1,3 +1,6 @@
+1.0.3 2026-10-19
+  - Units: all channels of 155 runs declared µV in channels.tsv and the .vhdr headers (were n/a), inferred from the same patient's raw µV recordings in nm000444 (80-500 Hz robust SD ratio 0.26-0.69 on 53 shared contacts). The 155 .vhdr files are now plain git files (were annexed). Data unchanged.
+
 1.0.2 2026-10-16
   - Restore the descriptive dataset Name recorded in the v1.0.0 history. Update generated metadata title and source hash.
 

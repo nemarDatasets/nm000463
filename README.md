@@ -55,3 +55,7 @@ Attribution Share Alike 4.0 International, cc-by-sa-4.0).
 
 Verbatim from the article (Lin et al. 2024, Materials and methods): "All patient data used in this study are approved by the local
 Institutional Review Board with written patient consent to share and use their de-identified information."
+
+## Units (added 2026-10-19, version 1.0.3)
+
+All channels (SEEG, ECOG and MISC, including the `<name>_rms` envelopes and the unlabelled `E###` channels of UMHS0030) of the 155 runs now say `µV` in channels.tsv and in the BrainVision headers (were `n/a`). **Unit inferred from the same patient's raw recordings in NEMAR nm000444, not stated in the release.** nm000444 holds the continuous recordings of UMHS-0028 in µV. Band-passed at 80-500 Hz (the band of these snippets), 120 s of sub-UMHS0028 ses-0002 day05 there have a robust SD per contact of 1.2-3.7 µV; the UMHS0028 background snippets here have 0.26-0.69 times that on the same 53 contacts (median 0.56). The factor of about 2 is what a different filter and quiet background snippets give; any other power of ten (mV, V) is excluded. UMHS0030 has no raw recording on NEMAR; its snippets come from the same release and pipeline and have the same magnitude (robust SD 0.2-1.2), so they get the same unit. The 2026-10-18 amplitude FAIL (UMHS0028 elec53) was this missing unit read as volts; elec53 is not an outlier (elec01, elec52 and the background run have the same amplitudes). Values unchanged. Evidence files: fix1019 `out/pubamp/` (Voyager Jobs ieeg-f19-pa-*, 19 Oct 2026).
